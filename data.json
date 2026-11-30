@@ -3,7 +3,7 @@
     "monthly_fee": 330,
     "trial_fee": 50,
     "studio_rent_per_session": 168,
-    "studio_sessions_count": 4
+    "studio_sessions_count": 5
   },
   "carried_over_income": {
     "ספטמבר 2026": 0,
@@ -119,7 +119,7 @@
         "status": "לא שולם",
         "paid_amount": 0,
         "allocation": "current",
-        "notes": "שילם ליובל בביט"
+        "notes": ""
       }
     }
   },
@@ -384,8 +384,8 @@
     },
     "דצמבר 2026": {
       "אנה ברודי": {
-        "status": "לא שולם",
-        "paid_amount": 0,
+        "status": "שולם",
+        "paid_amount": 475,
         "allocation": "current",
         "notes": ""
       },
@@ -420,8 +420,8 @@
         "notes": ""
       },
       "שיר שטיין": {
-        "status": "לא שולם",
-        "paid_amount": 0,
+        "status": "שולם",
+        "paid_amount": 475,
         "allocation": "current",
         "notes": ""
       },
@@ -444,8 +444,8 @@
         "notes": ""
       },
       "רון נחמיה": {
-        "status": "לא שולם",
-        "paid_amount": 0,
+        "status": "שולם חלקי",
+        "paid_amount": 440,
         "allocation": "current",
         "notes": ""
       },
@@ -464,7 +464,8 @@
     }
   },
   "monthly_fees": {
-    "ספטמבר 2026": 380
+    "ספטמבר 2026": 380,
+    "דצמבר 2026": 475
   },
   "studio_sessions_payment": {
     "ספטמבר 2026": [
@@ -536,6 +537,10 @@
       },
       {
         "session_number": 4,
+        "status": "לא שולם"
+      },
+      {
+        "session_number": 5,
         "status": "לא שולם"
       }
     ]
