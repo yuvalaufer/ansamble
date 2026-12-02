@@ -414,10 +414,10 @@
         "notes": ""
       },
       "נטע בן יצחק": {
-        "status": "לא שולם",
-        "paid_amount": 0,
+        "status": "שולם",
+        "paid_amount": 475,
         "allocation": "current",
-        "notes": ""
+        "notes": "הועבר לשירי ישירות ישירות לשירי"
       },
       "שיר שטיין": {
         "status": "שולם",
@@ -456,8 +456,8 @@
         "notes": ""
       },
       "אור קרני": {
-        "status": "לא שולם",
-        "paid_amount": 0,
+        "status": "שולם",
+        "paid_amount": 475,
         "allocation": "current",
         "notes": ""
       }
