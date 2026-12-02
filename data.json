@@ -3,7 +3,7 @@
     "monthly_fee": 330,
     "trial_fee": 50,
     "studio_rent_per_session": 168,
-    "studio_sessions_count": 5
+    "studio_sessions_count": 4
   },
   "carried_over_income": {
     "ספטמבר 2026": 0,
@@ -115,6 +115,14 @@
         "allocation": "current",
         "notes": ""
       },
+      "סער כגן": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      }
+    },
+    "ינואר 2027": {
       "סער כגן": {
         "status": "לא שולם",
         "paid_amount": 0,
@@ -461,6 +469,86 @@
         "allocation": "current",
         "notes": ""
       }
+    },
+    "ינואר 2027": {
+      "אנה ברודי": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      },
+      "אסף נעים": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      },
+      "הדס יריב": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      },
+      "יעל פארן": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      },
+      "ליאה שחרור וייס": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      },
+      "נטע בן יצחק": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      },
+      "שיר שטיין": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      },
+      "מירב שפר": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      },
+      "שי גינת": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      },
+      "טלי רובין": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      },
+      "רון נחמיה": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      },
+      "תמר שוב (סיביליה)": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      },
+      "אור קרני": {
+        "status": "לא שולם",
+        "paid_amount": 0,
+        "allocation": "current",
+        "notes": ""
+      }
     }
   },
   "monthly_fees": {
@@ -541,6 +629,24 @@
       },
       {
         "session_number": 5,
+        "status": "לא שולם"
+      }
+    ],
+    "ינואר 2027": [
+      {
+        "session_number": 1,
+        "status": "לא שולם"
+      },
+      {
+        "session_number": 2,
+        "status": "לא שולם"
+      },
+      {
+        "session_number": 3,
+        "status": "לא שולם"
+      },
+      {
+        "session_number": 4,
         "status": "לא שולם"
       }
     ]
