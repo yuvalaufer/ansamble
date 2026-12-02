@@ -390,14 +390,14 @@
         "notes": ""
       },
       "אסף נעים": {
-        "status": "לא שולם",
-        "paid_amount": 0,
+        "status": "שולם",
+        "paid_amount": 475,
         "allocation": "current",
         "notes": ""
       },
       "הדס יריב": {
-        "status": "לא שולם",
-        "paid_amount": 0,
+        "status": "שולם",
+        "paid_amount": 475,
         "allocation": "current",
         "notes": ""
       },
@@ -408,8 +408,8 @@
         "notes": ""
       },
       "ליאה שחרור וייס": {
-        "status": "לא שולם",
-        "paid_amount": 0,
+        "status": "שולם",
+        "paid_amount": 475,
         "allocation": "current",
         "notes": ""
       },
@@ -426,8 +426,8 @@
         "notes": ""
       },
       "מירב שפר": {
-        "status": "לא שולם",
-        "paid_amount": 0,
+        "status": "שולם",
+        "paid_amount": 475,
         "allocation": "current",
         "notes": ""
       },
