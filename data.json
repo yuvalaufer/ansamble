@@ -410,8 +410,8 @@
         "notes": ""
       },
       "יעל פארן": {
-        "status": "לא שולם",
-        "paid_amount": 0,
+        "status": "שולם",
+        "paid_amount": 475,
         "allocation": "current",
         "notes": ""
       },
@@ -613,7 +613,7 @@
     "דצמבר 2026": [
       {
         "session_number": 1,
-        "status": "לא שולם"
+        "status": "שולם"
       },
       {
         "session_number": 2,
